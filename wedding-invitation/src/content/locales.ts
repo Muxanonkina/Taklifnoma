@@ -2,6 +2,9 @@ export const locales = {
   ru: {
     coverTitle: "SIZ / TO'YIMIZGA / taklif etilgansiz",
     coverSignature: "muhabbat ila, / MUHAMMADALI VA MADINAHON",
+    coverTopLabel: "",
+    coverBottomLead: "muhabbat ila,",
+    coverInfoTitle: "Cover Component Details",
     introTitle: "Мы рады разделить этот день с вами",
     introText: [
       "Светлое и торжественное событие ждёт нас в апреле.",
@@ -14,6 +17,9 @@ export const locales = {
   uz: {
     coverTitle: "SIZ / TO'YIMIZGA / taklif etilgansiz",
     coverSignature: "muhabbat ila, / MUHAMMADALI VA MADINAHON",
+    coverTopLabel: "",
+    coverBottomLead: "muhabbat ila,",
+    coverInfoTitle: "Cover Component Details",
     introTitle: "Bu kunni siz bilan bo'lishishga tayyormiz",
     introText: [
       "Aprel oyida bizni kutayotgan yorqin va tantanali kun.",
