@@ -45,7 +45,7 @@ export function CalendarVenueSection() {
   const content = locales[locale as keyof typeof locales];
 
   return (
-    <section className="bg-[#f8f3e8] px-4 py-16 text-[#1f3b6d] sm:px-6 lg:px-8">
+    <section id="calendar-venue-section" className="bg-[#f8f3e8] px-4 py-16 text-[#1f3b6d] sm:px-6 lg:px-8">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-10 rounded-[2rem] border border-[#d8b86c]/50 bg-white/80 p-8 shadow-[0_10px_40px_rgba(50,96,175,0.08)] md:p-12">
         <div className="w-full max-w-2xl text-center">
           <p className="mb-3 text-sm uppercase tracking-[0.35em] text-[#b58b2a]">Aprel, 2026</p>

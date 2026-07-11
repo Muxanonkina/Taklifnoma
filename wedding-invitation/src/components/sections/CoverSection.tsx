@@ -1,6 +1,5 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import { WaxSeal } from "@/components/shared/WaxSeal";
 import { useAppStore } from "@/lib/store/useAppStore";
@@ -8,13 +7,12 @@ import { useLocale } from "@/lib/hooks/useLocale";
 
 export function CoverSection() {
   const content = useLocale();
-  const router = useRouter();
   const setMusic = useAppStore((state) => state.setMusic);
 
   const handleOpenInfo = () => {
-    
-   setTimeout(() => setMusic(true), 1000);
-    router.push("/cover-info");
+    setTimeout(() => setMusic(true), 5000);
+    const target = document.getElementById("calendar-venue-section");
+    target?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
   return (
